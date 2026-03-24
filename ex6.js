@@ -1,2 +1,4 @@
-let num = 2
-for(i = 1 ; i )
+let i = 0
+for(i = 0; i >= 10 ; i++){
+    console.log( i / 2 && i === 0)
+}
